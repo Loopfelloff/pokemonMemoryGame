@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+*{
+    padding: 0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display: flex;
+    flex-flow : column nowrap;
+    background-image: linear-gradient(to bottom , black , #C00, #f00   )
+    
+}
+
+.font-pokemon{
+    font-family : pokemon
+}
